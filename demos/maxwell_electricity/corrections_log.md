@@ -1,7 +1,11 @@
 # QA & Corrections Log — A Treatise on Electricity and Magnetism, Vol. I
 
 ## Automated Structural & Typographic Repairs
+- p.21: Classified figure placement as wrap_left (width=31%).
+- p.21: Classified figure placement as wrap_left (width=24%).
+- p.22: Classified figure placement as wrap_right (width=24%).
 - p.24: Fixed vertical reading-order inversion (max y-jump 59pt).
+- p.24: Classified figure placement as wrap_right (width=24%).
 - Processed 0 MinerU figures + 4 300-DPI PDF crops into POD & E-Ink figure sets.
 - Rejoined split paragraph across p.7→p.7 (0 intervening figure(s)).
 - Rejoined split paragraph across p.7→p.8 (0 intervening figure(s)).
@@ -10,8 +14,8 @@
 - Rejoined split paragraph across p.20→p.20 (0 intervening figure(s)).
 - Rejoined split paragraph across p.21→p.21 (0 intervening figure(s)).
 - Rejoined split paragraph across p.21→p.21 (1 intervening figure(s)).
-- Rejoined split paragraph across p.22→p.22 (1 intervening figure(s)).
-- Rejoined split paragraph across p.24→p.24 (0 intervening figure(s)).
+- Rejoined split paragraph across p.22→p.22 (0 intervening figure(s)).
+- Rejoined split paragraph across p.24→p.24 (1 intervening figure(s)).
 - Anchored footnote (*) from p.6 into paragraph on p.7.
 - Anchored footnote (*) from p.6 into paragraph on p.7.
 - Anchored footnote (*) from p.7 into paragraph on p.7.
@@ -61,6 +65,3 @@
 
 | Location | Category | Status | Details |
 |---|---|---|---|
-| `sec04:p28` | vlm_error | Skipped | `` → `` |
-| `sec07:p8` | vlm_error | Skipped | `` → `` |
-| `sec11:p4` | vlm_error | Skipped | `` → `` |

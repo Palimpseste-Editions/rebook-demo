@@ -1,5 +1,5 @@
 {
-  "elapsed_sec": 235.35,
+  "elapsed_sec": 72.56,
   "stats": {
     "sections": 12,
     "paragraphs": 219,
@@ -14,12 +14,12 @@
   "artifacts": {
     "pdf_pod": {
       "path": "Maxwell_Electricity_1873_POD_A5.pdf",
-      "size_bytes": 159701,
+      "size_bytes": 158603,
       "warnings": 0
     },
     "pdf_remarkable2": {
       "path": "Maxwell_Electricity_1873_reMarkable2.pdf",
-      "size_bytes": 162734,
+      "size_bytes": 161358,
       "warnings": 0
     },
     "epub3_eaa": {

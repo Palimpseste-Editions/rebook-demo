@@ -88,39 +88,9 @@ and also their bases (——)
 - WARNING: Footnote on p.30 (*: "which is =...") had no explicit inline marker.
 - WARNING: Footnote on p.30 (*: "is ⊢...") had no explicit inline marker.
 - WARNING: Footnote on p.30 (*: "Q. E. D....") had no explicit inline marker.
+- Auto-cleanup: Fixed historical long-s (f -> s) (187x).
 
 ## Applied VLM / Editorial Changes (0)
 
 | Location | Category | Status | Details |
 |---|---|---|---|
-| `sec01:p7` | vlm_error | Skipped | `` → `` |
-| `sec01:p9` | vlm_error | Skipped | `` → `` |
-| `sec01:p10` | vlm_error | Skipped | `` → `` |
-| `sec01:p11` | vlm_error | Skipped | `` → `` |
-| `sec01:p15` | vlm_error | Skipped | `` → `` |
-| `sec01:p17` | vlm_error | Skipped | `` → `` |
-| `sec01:p18` | vlm_error | Skipped | `` → `` |
-| `sec01:p20` | vlm_error | Skipped | `` → `` |
-| `sec01:p28` | vlm_error | Skipped | `` → `` |
-| `sec02:p0` | vlm_error | Skipped | `` → `` |
-| `sec02:p1` | vlm_error | Skipped | `` → `` |
-| `sec02:p2` | vlm_error | Skipped | `` → `` |
-| `sec02:p6` | vlm_error | Skipped | `` → `` |
-| `sec02:p8` | vlm_error | Skipped | `` → `` |
-| `sec03:p1` | vlm_error | Skipped | `` → `` |
-| `sec03:p2` | vlm_error | Skipped | `` → `` |
-| `sec03:p9` | vlm_error | Skipped | `` → `` |
-| `sec03:p10` | vlm_error | Skipped | `` → `` |
-| `sec03:p16` | vlm_error | Skipped | `` → `` |
-| `sec03:p23` | vlm_error | Skipped | `` → `` |
-| `sec03:p25` | vlm_error | Skipped | `` → `` |
-| `sec03:p29` | vlm_error | Skipped | `` → `` |
-| `sec04:p7` | vlm_error | Skipped | `` → `` |
-| `sec04:p15` | vlm_error | Skipped | `` → `` |
-| `sec04:p66` | vlm_error | Skipped | `` → `` |
-| `sec04:p74` | vlm_error | Skipped | `` → `` |
-| `sec04:p78` | vlm_error | Skipped | `` → `` |
-| `sec04:p89` | vlm_error | Skipped | `` → `` |
-| `sec04:p95` | vlm_error | Skipped | `` → `` |
-| `sec04:p109` | vlm_error | Skipped | `` → `` |
-| `sec04:p112` | vlm_error | Skipped | `` → `` |

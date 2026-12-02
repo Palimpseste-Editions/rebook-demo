@@ -34,10 +34,3 @@
 
 | Location | Category | Status | Details |
 |---|---|---|---|
-| `sec01:p0` | vlm_error | Skipped | `` → `` |
-| `sec04:p1` | vlm_error | Skipped | `` → `` |
-| `sec05:p1` | vlm_error | Skipped | `` → `` |
-| `sec05:p10` | vlm_error | Skipped | `` → `` |
-| `sec07:p4` | vlm_error | Skipped | `` → `` |
-| `sec08:p2` | vlm_error | Skipped | `` → `` |
-| `sec09:p4` | vlm_error | Skipped | `` → `` |

@@ -1,5 +1,5 @@
 {
-  "elapsed_sec": 155.98,
+  "elapsed_sec": 70.79,
   "stats": {
     "sections": 10,
     "paragraphs": 57,
@@ -14,12 +14,12 @@
   "artifacts": {
     "pdf_pod": {
       "path": "Einstein_Relativity_1920_POD_A5.pdf",
-      "size_bytes": 195767,
+      "size_bytes": 185584,
       "warnings": 0
     },
     "pdf_remarkable2": {
       "path": "Einstein_Relativity_1920_reMarkable2.pdf",
-      "size_bytes": 177713,
+      "size_bytes": 188091,
       "warnings": 0
     },
     "epub3_eaa": {
