@@ -1,6 +1,6 @@
 # rebook-demo — Public-Domain Book Re-Edition & EAA EPUB 3.3 Showcase
 
-Live GitHub Pages site: **https://alex-crr.github.io/rebook-demo/**
+Live GitHub Pages site: **https://palimpseste-editions.github.io/rebook-demo/**
 
 This repository hosts the static GitHub Pages showcase and generated deliverables for four 100% public-domain scientific & mathematical classics (1847–1920) processed with **rebook**:
 
