@@ -3,48 +3,61 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>rebook — Automated Book Re-Edition &amp; EAA EPUB 3.3 Demo Showcase</title>
-  <meta name="description" content="Public-domain scientific classics digitized and re-typeset into Print-on-Demand A5 PDFs, reMarkable 2 E-Ink editions, and validated EAA-compliant EPUB 3.3." />
+  <title>rebook — Side-by-Side Book Re-Edition &amp; EAA EPUB 3.3 Demo</title>
+  <meta name="description" content="Side-by-side comparison of public-domain archival scans vs. rebook Print-on-Demand A5 PDFs, reMarkable 2 E-Ink editions, and validated EAA EPUB 3.3." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top">
+      <a class="brand" href="#comparison">
         <span class="brand-mark" aria-hidden="true">§</span>
         <span class="brand-text">rebook</span>
+        <span class="brand-sub">Public-Domain File Comparison</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
+        <a href="#comparison">File Comparison</a>
         <a href="#pipeline">Pipeline</a>
-        <a href="#showcase">Showcase</a>
         <a href="#about">Accessibility</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
+  <main>
+    <section id="comparison" class="compare-section">
       <div class="container">
-        <p class="eyebrow">Public-Domain Demo Showcase · 1847–1920</p>
-        <h1>From Raw Archival Scans to Print-Ready Books &amp; Accessible EPUB 3.3</h1>
-        <p class="hero-lead">
-          <strong>rebook</strong> is a local, GPU-accelerated book re-edition pipeline that transforms
-          scanned monographs—including 2-up spreads, complex mathematical equations, footnotes, and engraved plates—into
-          publication-grade <strong>ISO A5 Print-on-Demand PDFs</strong>, <strong>reMarkable 2 E-Ink editions</strong>,
-          and <strong>European Accessibility Act (EAA) EPUB 3.3</strong> files.
-        </p>
-
-        <div class="badge-row" role="list" aria-label="Pipeline guarantees">
-          <span class="badge" role="listitem">0 LuaLaTeX Warnings</span>
-          <span class="badge" role="listitem">EAA EPUB 3.3 Validated</span>
-          <span class="badge" role="listitem">100% Local GPU Execution</span>
-          <span class="badge" role="listitem">Public Domain 1847–1920</span>
+        <div class="compare-top">
+          <div>
+            <p class="eyebrow">Public-Domain Showcase · 1847–1920</p>
+            <h1>Original Scan vs. Re-Typeset Edition</h1>
+          </div>
+          <div class="badge-row" role="list" aria-label="Pipeline guarantees">
+            <span class="badge" role="listitem">0 LuaLaTeX Warnings</span>
+            <span class="badge" role="listitem">EAA EPUB 3.3 Validated</span>
+            <span class="badge" role="listitem">100% Local GPU</span>
+          </div>
         </div>
 
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#showcase">Explore the 4 Editions</a>
-          <a class="btn btn-secondary" href="#pipeline">How the Pipeline Works</a>
+        <div class="book-tabs" role="tablist" aria-label="Demo books">
+          <button class="book-tab active" role="tab" aria-selected="true" data-book="byrne_euclid">
+            <span class="tab-year">1847</span>
+            <span class="tab-title">Byrne’s Euclid</span>
+          </button>
+          <button class="book-tab" role="tab" aria-selected="false" data-book="darwin_origin">
+            <span class="tab-year">1859</span>
+            <span class="tab-title">Darwin’s Origin</span>
+          </button>
+          <button class="book-tab" role="tab" aria-selected="false" data-book="maxwell_electricity">
+            <span class="tab-year">1873</span>
+            <span class="tab-title">Maxwell’s Treatise</span>
+          </button>
+          <button class="book-tab" role="tab" aria-selected="false" data-book="einstein_relativity">
+            <span class="tab-year">1920</span>
+            <span class="tab-title">Einstein’s Relativity</span>
+          </button>
         </div>
+
+        <article id="book-detail" class="book-panel" aria-live="polite"></article>
       </div>
     </section>
 
@@ -86,43 +99,7 @@
       </div>
     </section>
 
-    <section id="showcase" class="section">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Interactive Editions</p>
-          <h2>Four Public-Domain Scientific Classics</h2>
-          <p class="section-sub">Select an edition below to inspect rendered page previews, view the side-by-side QA report, or download the generated POD PDF, reMarkable 2 PDF, and EAA EPUB 3.3.</p>
-        </div>
-
-        <div class="book-tabs" role="tablist" aria-label="Demo books">
-          <button class="book-tab active" role="tab" aria-selected="true" data-book="byrne_euclid">
-            <span class="tab-year">1847</span>
-            <span class="tab-title">Byrne’s Euclid</span>
-          </button>
-          <button class="book-tab" role="tab" aria-selected="false" data-book="darwin_origin">
-            <span class="tab-year">1859</span>
-            <span class="tab-title">Darwin’s Origin</span>
-          </button>
-          <button class="book-tab" role="tab" aria-selected="false" data-book="maxwell_electricity">
-            <span class="tab-year">1873</span>
-            <span class="tab-title">Maxwell’s Treatise</span>
-          </button>
-          <button class="book-tab" role="tab" aria-selected="false" data-book="einstein_relativity">
-            <span class="tab-year">1920</span>
-            <span class="tab-title">Einstein’s Relativity</span>
-          </button>
-        </div>
-
-        <article id="book-detail" class="book-panel" aria-live="polite"></article>
-
-        <div class="overview-strip" aria-label="All editions quick links">
-          <h3 class="overview-heading">All Demo Deliverables at a Glance</h3>
-          <div class="overview-grid" id="overview-grid"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section section-alt">
+    <section id="about" class="section">
       <div class="container about-grid">
         <div>
           <p class="eyebrow">Compliance &amp; Craft</p>
@@ -142,7 +119,7 @@
           <dl class="audit-dl">
             <div><dt>Total Classics Processed</dt><dd>4 Public-Domain Excerpts</dd></div>
             <div><dt>LuaLaTeX Build Warnings</dt><dd>0 across all 8 PDFs</dd></div>
-            <div><dt>EPUB 3.3 Validation</dt><dd>4 / 4 Valid (`missing_alt: 0`)</dd></div>
+            <div><dt>EPUB 3.3 Validation</dt><dd>4 / 4 Valid (missing_alt: 0)</dd></div>
             <div><dt>Total Plates &amp; Diagrams</dt><dd>80 re-cropped &amp; enhanced</dd></div>
             <div><dt>Equations &amp; Footnotes</dt><dd>68 equations · 38 footnotes</dd></div>
           </dl>
@@ -154,20 +131,26 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>
-        <strong>Public Domain Notice:</strong> All four sample works (1847–1920) are in the public domain.
-        Generated outputs are provided for demonstration of the <code>rebook</code> digitization pipeline.
+        <strong>Public Domain Notice:</strong> All four sample works (1847–1920), including the original scan excerpts, are in the public domain.
       </p>
       <p class="footer-meta">Palimpseste Editions · rebook-demo · GitHub Pages Showcase</p>
     </div>
   </footer>
 
-  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Page preview">
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Side-by-side page preview">
     <button class="lb-close" id="lb-close" aria-label="Close preview">&times;</button>
     <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous page">&#8249;</button>
-    <figure class="lb-figure">
-      <img id="lb-img" src="" alt="" />
-      <figcaption id="lb-caption"></figcaption>
-    </figure>
+    <div class="lb-pair">
+      <figure class="lb-figure">
+        <span class="lb-tag">Original Scan</span>
+        <img id="lb-img-orig" src="" alt="" />
+      </figure>
+      <figure class="lb-figure">
+        <span class="lb-tag">Re-Typeset (rebook)</span>
+        <img id="lb-img-new" src="" alt="" />
+      </figure>
+    </div>
+    <p class="lb-caption" id="lb-caption"></p>
     <button class="lb-nav lb-next" id="lb-next" aria-label="Next page">&#8250;</button>
   </div>
 
