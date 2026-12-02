@@ -1,0 +1,38 @@
+{
+  "elapsed_sec": 319.04,
+  "stats": {
+    "sections": 4,
+    "paragraphs": 169,
+    "figures": 73,
+    "tables": 0,
+    "equations": 4,
+    "footnotes": 0,
+    "references": 0,
+    "words": 3218,
+    "missing_alt": 73
+  },
+  "artifacts": {
+    "pdf_pod": {
+      "path": "Byrne_Euclid_1847_POD_A5.pdf",
+      "size_bytes": 4325944,
+      "warnings": 0
+    },
+    "pdf_remarkable2": {
+      "path": "Byrne_Euclid_1847_reMarkable2.pdf",
+      "size_bytes": 3765189,
+      "warnings": 0
+    },
+    "epub3_eaa": {
+      "path": "Byrne_Euclid_1847_EAA.epub",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "images": 74,
+        "missing_alt": 0,
+        "eaa_metadata": true
+      }
+    },
+    "corrections_log": "corrections_log.md",
+    "qa_html": "Byrne_Euclid_1847_qa_review.html"
+  }
+}

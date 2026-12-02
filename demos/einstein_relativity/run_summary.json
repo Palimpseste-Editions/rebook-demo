@@ -1,0 +1,38 @@
+{
+  "elapsed_sec": 155.98,
+  "stats": {
+    "sections": 10,
+    "paragraphs": 57,
+    "figures": 2,
+    "tables": 0,
+    "equations": 10,
+    "footnotes": 0,
+    "references": 0,
+    "words": 4985,
+    "missing_alt": 2
+  },
+  "artifacts": {
+    "pdf_pod": {
+      "path": "Einstein_Relativity_1920_POD_A5.pdf",
+      "size_bytes": 195767,
+      "warnings": 0
+    },
+    "pdf_remarkable2": {
+      "path": "Einstein_Relativity_1920_reMarkable2.pdf",
+      "size_bytes": 177713,
+      "warnings": 0
+    },
+    "epub3_eaa": {
+      "path": "Einstein_Relativity_1920_EAA.epub",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "images": 3,
+        "missing_alt": 0,
+        "eaa_metadata": true
+      }
+    },
+    "corrections_log": "corrections_log.md",
+    "qa_html": "Einstein_Relativity_1920_qa_review.html"
+  }
+}

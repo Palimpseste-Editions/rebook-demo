@@ -1,0 +1,38 @@
+{
+  "elapsed_sec": 235.35,
+  "stats": {
+    "sections": 12,
+    "paragraphs": 219,
+    "figures": 4,
+    "tables": 0,
+    "equations": 54,
+    "footnotes": 38,
+    "references": 0,
+    "words": 8889,
+    "missing_alt": 4
+  },
+  "artifacts": {
+    "pdf_pod": {
+      "path": "Maxwell_Electricity_1873_POD_A5.pdf",
+      "size_bytes": 159701,
+      "warnings": 0
+    },
+    "pdf_remarkable2": {
+      "path": "Maxwell_Electricity_1873_reMarkable2.pdf",
+      "size_bytes": 162734,
+      "warnings": 0
+    },
+    "epub3_eaa": {
+      "path": "Maxwell_Electricity_1873_EAA.epub",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "images": 4,
+        "missing_alt": 0,
+        "eaa_metadata": true
+      }
+    },
+    "corrections_log": "corrections_log.md",
+    "qa_html": "Maxwell_Electricity_1873_qa_review.html"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "elapsed_sec": 104.78,
+  "stats": {
+    "sections": 23,
+    "paragraphs": 60,
+    "figures": 1,
+    "tables": 1,
+    "equations": 0,
+    "footnotes": 0,
+    "references": 0,
+    "words": 7162,
+    "missing_alt": 1
+  },
+  "artifacts": {
+    "pdf_pod": {
+      "path": "Darwin_Origin_1859_POD_A5.pdf",
+      "size_bytes": 191249,
+      "warnings": 0
+    },
+    "pdf_remarkable2": {
+      "path": "Darwin_Origin_1859_reMarkable2.pdf",
+      "size_bytes": 163883,
+      "warnings": 0
+    },
+    "epub3_eaa": {
+      "path": "Darwin_Origin_1859_EAA.epub",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "images": 1,
+        "missing_alt": 0,
+        "eaa_metadata": true
+      }
+    },
+    "corrections_log": "corrections_log.md",
+    "qa_html": "Darwin_Origin_1859_qa_review.html"
+  }
+}
