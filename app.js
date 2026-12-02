@@ -36,8 +36,7 @@
       defaultPageIdx: 1,
       spreads: [
         { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.png", after: "preview/match-title.png" },
-        { label: "Relativity of Simultaneity (Fig. 1)", origPage: 20, afterPage: 15, orig: "preview_orig/match-simultaneity.png", after: "preview/match-simultaneity.png" },
-        { label: "Lorentz Transformation (Fig. 2)", origPage: 29, afterPage: 21, orig: "preview_orig/match-lorentz.png", after: "preview/match-lorentz.png" }
+        { label: "Relativity of Simultaneity (Fig. 1)", origPage: 20, afterPage: 13, orig: "preview_orig/match-simultaneity.png", after: "preview/match-simultaneity.png" }
       ]
     },
     {
@@ -53,9 +52,7 @@
       defaultPageIdx: 1,
       spreads: [
         { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.png", after: "preview/match-title.png" },
-        { label: "Surface-Integrals (Thm. III)", origPage: 12, afterPage: 12, orig: "preview_orig/match-thm3.png", after: "preview/match-thm3.png" },
-        { label: "∇ Convergence & Curl", origPage: 21, afterPage: 23, orig: "preview_orig/match-curl.png", after: "preview/match-curl.png" },
-        { label: "Faraday’s Ice-Pail (Fig. 4)", origPage: 24, afterPage: 27, orig: "preview_orig/match-icepail.png", after: "preview/match-icepail.png" }
+        { label: "∇ Convergence & Curl", origPage: 21, afterPage: 21, orig: "preview_orig/match-curl.png", after: "preview/match-curl.png" }
       ]
     },
     {
@@ -71,8 +68,7 @@
       defaultPageIdx: 1,
       spreads: [
         { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.png", after: "preview/match-title.png" },
-        { label: "Introduction: Abstract", origPage: 9, afterPage: 16, orig: "preview_orig/match-intro.png", after: "preview/match-intro.png" },
-        { label: "Malthus & Natural Selection", origPage: 11, afterPage: 18, orig: "preview_orig/match-malthus.png", after: "preview/match-malthus.png" }
+        { label: "Introduction: Abstract", origPage: 9, afterPage: 3, orig: "preview_orig/match-intro.png", after: "preview/match-intro.png" }
       ]
     }
   ];
@@ -165,7 +161,7 @@
         <div class="compare-pane">
           <div class="pane-bar">
             <span>${book.afterLabel}</span>
-            <span>Edition p. ${sp.afterPage}</span>
+            <span>1:1 Page Render (p. ${sp.afterPage})</span>
           </div>
           <button class="pane-img-btn" type="button" data-open-lb="1" title="Click to enlarge side-by-side">
             <img src="${book.base}/${sp.after}" alt="${book.title} ${book.afterLabel} ${sp.label}" />
@@ -222,7 +218,7 @@
     lbOrig.alt = `${activeBook.title} original scan ${sp.label}`;
     lbNew.src = `${activeBook.base}/${sp.after}`;
     lbNew.alt = `${activeBook.title} ${activeBook.afterLabel} ${sp.label}`;
-    lbCap.textContent = `${activeBook.title} (${activeBook.year}) · ${sp.label} (Scan p.${sp.origPage} → Ed. p.${sp.afterPage})`;
+    lbCap.textContent = `${activeBook.title} (${activeBook.year}) · ${sp.label} (Scan p.${sp.origPage} → 1:1 Render)`;
   }
 
   tabButtons.forEach((btn) => {
