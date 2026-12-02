@@ -16,11 +16,46 @@
       stats: { sections: 4, words: 3218, figures: 73, equations: 4, footnotes: 0, warnings: 0, images: 74, elapsed: "319.0 s" },
       defaultPageIdx: 2,
       spreads: [
-        { label: "Title & Pythagoras", orig: "preview_orig/p-1.png", after: "preview_vector_color/p-1.png" },
-        { label: "Intro: Line & 3D Prism", orig: "preview_orig/p-4.png", after: "preview_vector_color/p-4.png" },
-        { label: "Prop. I (Circles)", orig: "preview_orig/p-5.png", after: "preview_vector_color/p-5.png" },
-        { label: "Prop. II (Line Transfer)", orig: "preview_orig/p-6.png", after: "preview_vector_color/p-6.png" },
-        { label: "Prop. IV (SAS)", orig: "preview_orig/p-7.png", after: "preview_vector_color/p-7.png" }
+        { label: "Title & Pythagoras", origPage: 1, afterPage: 1, orig: "preview_orig/p-1.png", after: "preview_vector_color/p-1.png" },
+        { label: "Intro: Line & 3D Prism", origPage: 9, afterPage: 4, orig: "preview_orig/p-4.png", after: "preview_vector_color/p-4.png" },
+        { label: "Prop. I (Circles)", origPage: 15, afterPage: 5, orig: "preview_orig/p-5.png", after: "preview_vector_color/p-5.png" },
+        { label: "Prop. II (Line Transfer)", origPage: 16, afterPage: 6, orig: "preview_orig/p-6.png", after: "preview_vector_color/p-6.png" },
+        { label: "Prop. IV (SAS)", origPage: 18, afterPage: 7, orig: "preview_orig/p-7.png", after: "preview_vector_color/p-7.png" }
+      ]
+    },
+    {
+      id: "einstein_relativity",
+      title: "Relativity: The Special and General Theory",
+      author: "Albert Einstein",
+      year: "1920",
+      highlight: "Vector-redrawn diagrams · 10 equations · 2 inline figures · 4,985 words",
+      afterLabel: "Re-Typeset + Vector Figures (rebook)",
+      base: "demos/einstein_relativity",
+      prefix: "Einstein_Relativity_1920",
+      stats: { sections: 10, words: 4985, figures: 2, equations: 10, footnotes: 0, warnings: 0, images: 3, elapsed: "156.0 s" },
+      defaultPageIdx: 1,
+      spreads: [
+        { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.png", after: "preview/match-title.png" },
+        { label: "Relativity of Simultaneity (Fig. 1)", origPage: 20, afterPage: 15, orig: "preview_orig/match-simultaneity.png", after: "preview/match-simultaneity.png" },
+        { label: "Lorentz Transformation (Fig. 2)", origPage: 29, afterPage: 21, orig: "preview_orig/match-lorentz.png", after: "preview/match-lorentz.png" }
+      ]
+    },
+    {
+      id: "maxwell_electricity",
+      title: "A Treatise on Electricity and Magnetism",
+      author: "James Clerk Maxwell",
+      year: "1873",
+      highlight: "54 mathematical equations · 38 anchored footnotes · 4 vector/cleaned figures",
+      afterLabel: "Re-Typeset + Vector Figures (rebook)",
+      base: "demos/maxwell_electricity",
+      prefix: "Maxwell_Electricity_1873",
+      stats: { sections: 12, words: 8889, figures: 4, equations: 54, footnotes: 38, warnings: 0, images: 4, elapsed: "235.4 s" },
+      defaultPageIdx: 1,
+      spreads: [
+        { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.png", after: "preview/match-title.png" },
+        { label: "Surface-Integrals (Thm. III)", origPage: 12, afterPage: 12, orig: "preview_orig/match-thm3.png", after: "preview/match-thm3.png" },
+        { label: "∇ Convergence & Curl", origPage: 21, afterPage: 23, orig: "preview_orig/match-curl.png", after: "preview/match-curl.png" },
+        { label: "Faraday’s Ice-Pail (Fig. 4)", origPage: 24, afterPage: 27, orig: "preview_orig/match-icepail.png", after: "preview/match-icepail.png" }
       ]
     },
     {
@@ -33,48 +68,11 @@
       base: "demos/darwin_origin",
       prefix: "Darwin_Origin_1859",
       stats: { sections: 23, words: 7162, figures: 1, equations: 0, footnotes: 0, warnings: 0, images: 1, elapsed: "104.8 s" },
-      defaultPageIdx: 0,
+      defaultPageIdx: 1,
       spreads: [
-        { label: "page-01", orig: "preview_orig/page-01.png", after: "preview/page-01.png" },
-        { label: "page-02", orig: "preview_orig/page-02.png", after: "preview/page-02.png" },
-        { label: "page-16", orig: "preview_orig/page-16.png", after: "preview/page-16.png" },
-        { label: "page-18", orig: "preview_orig/page-18.png", after: "preview/page-18.png" }
-      ]
-    },
-    {
-      id: "maxwell_electricity",
-      title: "A Treatise on Electricity and Magnetism",
-      author: "James Clerk Maxwell",
-      year: "1873",
-      highlight: "54 mathematical equations · 38 anchored footnotes · 8,889 words",
-      afterLabel: "Re-Typeset Output (rebook)",
-      base: "demos/maxwell_electricity",
-      prefix: "Maxwell_Electricity_1873",
-      stats: { sections: 12, words: 8889, figures: 4, equations: 54, footnotes: 38, warnings: 0, images: 4, elapsed: "235.4 s" },
-      defaultPageIdx: 0,
-      spreads: [
-        { label: "page-01", orig: "preview_orig/page-01.png", after: "preview/page-01.png" },
-        { label: "page-02", orig: "preview_orig/page-02.png", after: "preview/page-02.png" },
-        { label: "page-12", orig: "preview_orig/page-12.png", after: "preview/page-12.png" },
-        { label: "page-22", orig: "preview_orig/page-22.png", after: "preview/page-22.png" }
-      ]
-    },
-    {
-      id: "einstein_relativity",
-      title: "Relativity: The Special and General Theory",
-      author: "Albert Einstein",
-      year: "1920",
-      highlight: "10 sections · 10 equations · 2 inline figures · 4,985 words",
-      afterLabel: "Re-Typeset Output (rebook)",
-      base: "demos/einstein_relativity",
-      prefix: "Einstein_Relativity_1920",
-      stats: { sections: 10, words: 4985, figures: 2, equations: 10, footnotes: 0, warnings: 0, images: 3, elapsed: "156.0 s" },
-      defaultPageIdx: 0,
-      spreads: [
-        { label: "page-01", orig: "preview_orig/page-01.png", after: "preview/page-01.png" },
-        { label: "page-02", orig: "preview_orig/page-02.png", after: "preview/page-02.png" },
-        { label: "page-18", orig: "preview_orig/page-18.png", after: "preview/page-18.png" },
-        { label: "page-22", orig: "preview_orig/page-22.png", after: "preview/page-22.png" }
+        { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.png", after: "preview/match-title.png" },
+        { label: "Introduction: Abstract", origPage: 9, afterPage: 16, orig: "preview_orig/match-intro.png", after: "preview/match-intro.png" },
+        { label: "Malthus & Natural Selection", origPage: 11, afterPage: 18, orig: "preview_orig/match-malthus.png", after: "preview/match-malthus.png" }
       ]
     }
   ];
@@ -128,7 +126,7 @@
 
       <div class="actions-bar">
         ${vectorButtons}
-        <a class="btn btn-secondary" href="${u.orig}" target="_blank" rel="noopener">Original Scan PDF</a>
+        <a class="btn btn-secondary" href="${u.orig}" target="_blank" rel="noopener">Original 30p Scan PDF</a>
         <a class="btn ${book.vectorColorPdf ? "btn-secondary" : "btn-primary"}" href="${u.pod}" target="_blank" rel="noopener">POD A5 PDF</a>
         <a class="btn btn-secondary" href="${u.rm2}" target="_blank" rel="noopener">reMarkable 2 PDF</a>
         <a class="btn btn-secondary" href="${u.epub}" download>EAA EPUB 3.3</a>
@@ -158,7 +156,7 @@
         <div class="compare-pane">
           <div class="pane-bar">
             <span>Original Archival Scan (${book.year})</span>
-            <span>${sp.label}</span>
+            <span>Scan p. ${sp.origPage}</span>
           </div>
           <button class="pane-img-btn" type="button" data-open-lb="1" title="Click to enlarge side-by-side">
             <img src="${book.base}/${sp.orig}" alt="${book.title} original scan ${sp.label}" />
@@ -167,7 +165,7 @@
         <div class="compare-pane">
           <div class="pane-bar">
             <span>${book.afterLabel}</span>
-            <span>${sp.label}</span>
+            <span>Edition p. ${sp.afterPage}</span>
           </div>
           <button class="pane-img-btn" type="button" data-open-lb="1" title="Click to enlarge side-by-side">
             <img src="${book.base}/${sp.after}" alt="${book.title} ${book.afterLabel} ${sp.label}" />
@@ -224,7 +222,7 @@
     lbOrig.alt = `${activeBook.title} original scan ${sp.label}`;
     lbNew.src = `${activeBook.base}/${sp.after}`;
     lbNew.alt = `${activeBook.title} ${activeBook.afterLabel} ${sp.label}`;
-    lbCap.textContent = `${activeBook.title} (${activeBook.year}) · ${sp.label} (${pageIdx + 1}/${activeBook.spreads.length})`;
+    lbCap.textContent = `${activeBook.title} (${activeBook.year}) · ${sp.label} (Scan p.${sp.origPage} → Ed. p.${sp.afterPage})`;
   }
 
   tabButtons.forEach((btn) => {
