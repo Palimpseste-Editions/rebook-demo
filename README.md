@@ -16,7 +16,7 @@ Each showcase folder under `demos/<slug>/` includes:
 - Validated EAA-compliant EPUB 3.3 (`*_EAA.epub`)
 - Interactive Side-by-Side QA Dashboard (`*_qa_review.html`)
 - Corrections audit log (`corrections_log.md`) and pipeline metrics (`run_summary.json`)
-- Matched page previews (`preview_orig/page-*.png` and `preview/page-*.png`)
+- Matched page previews (`preview_orig/*.webp` and `preview*/*.webp`; only the pages the site shows are kept)
 
 ## Local Preview
 

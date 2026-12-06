@@ -7,20 +7,19 @@
       title: "The First Six Books of the Elements of Euclid",
       author: "Oliver Byrne",
       year: "1847",
-      highlight: "100% vector TikZ reconstruction · 73 geometric diagrams · 74 EPUB images (0 missing alt-text)",
+      highlight: (s) => `100% vector TikZ reconstruction · ${s.figures} geometric diagrams · ${s.images} EPUB images (${s.epubMissingAlt} missing alt-text)`,
       afterLabel: "Vector TikZ Edition (rebook)",
       base: "demos/byrne_euclid",
       prefix: "Byrne_Euclid_1847",
       vectorColorPdf: "demos/byrne_euclid/Byrne_Euclid_1847_Vector_Color_A5.pdf",
       vectorRm2Pdf: "demos/byrne_euclid/Byrne_Euclid_1847_Vector_reMarkable2.pdf",
-      stats: { sections: 4, words: 3218, figures: 73, equations: 4, footnotes: 0, warnings: 0, images: 74, elapsed: "319.0 s" },
       defaultPageIdx: 2,
       spreads: [
-        { label: "Title & Pythagoras", origPage: 1, afterPage: 1, orig: "preview_orig/p-1.png", after: "preview_vector_color/p-1.png" },
-        { label: "Intro: Line & 3D Prism", origPage: 9, afterPage: 4, orig: "preview_orig/p-4.png", after: "preview_vector_color/p-4.png" },
-        { label: "Prop. I (Circles)", origPage: 15, afterPage: 5, orig: "preview_orig/p-5.png", after: "preview_vector_color/p-5.png" },
-        { label: "Prop. II (Line Transfer)", origPage: 16, afterPage: 6, orig: "preview_orig/p-6.png", after: "preview_vector_color/p-6.png" },
-        { label: "Prop. IV (SAS)", origPage: 18, afterPage: 7, orig: "preview_orig/p-7.png", after: "preview_vector_color/p-7.png" }
+        { label: "Title & Pythagoras", origPage: 1, afterPage: 1, orig: "preview_orig/p-1.webp", after: "preview_vector_color/p-1.webp" },
+        { label: "Intro: Line & 3D Prism", origPage: 9, afterPage: 4, orig: "preview_orig/p-4.webp", after: "preview_vector_color/p-4.webp" },
+        { label: "Prop. I (Circles)", origPage: 15, afterPage: 5, orig: "preview_orig/p-5.webp", after: "preview_vector_color/p-5.webp" },
+        { label: "Prop. II (Line Transfer)", origPage: 16, afterPage: 6, orig: "preview_orig/p-6.webp", after: "preview_vector_color/p-6.webp" },
+        { label: "Prop. IV (SAS)", origPage: 18, afterPage: 7, orig: "preview_orig/p-7.webp", after: "preview_vector_color/p-7.webp" }
       ]
     },
     {
@@ -28,15 +27,14 @@
       title: "Relativity: The Special and General Theory",
       author: "Albert Einstein",
       year: "1920",
-      highlight: "Vector-redrawn diagrams · 10 equations · 2 inline figures · 4,985 words",
+      highlight: (s) => `Vector-redrawn diagrams · ${s.equations} equations · ${s.figures} inline figures · ${s.words.toLocaleString("en")} words`,
       afterLabel: "Re-Typeset + Vector Figures (rebook)",
       base: "demos/einstein_relativity",
       prefix: "Einstein_Relativity_1920",
-      stats: { sections: 10, words: 4985, figures: 2, equations: 10, footnotes: 0, warnings: 0, images: 3, elapsed: "156.0 s" },
       defaultPageIdx: 1,
       spreads: [
-        { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.png", after: "preview/match-title.png" },
-        { label: "Relativity of Simultaneity (Fig. 1)", origPage: 20, afterPage: 13, orig: "preview_orig/match-simultaneity.png", after: "preview/match-simultaneity.png" }
+        { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.webp", after: "preview/match-title.webp" },
+        { label: "Relativity of Simultaneity (Fig. 1)", origPage: 20, afterPage: 13, orig: "preview_orig/match-simultaneity.webp", after: "preview/match-simultaneity.webp" }
       ]
     },
     {
@@ -44,15 +42,14 @@
       title: "A Treatise on Electricity and Magnetism",
       author: "James Clerk Maxwell",
       year: "1873",
-      highlight: "54 mathematical equations · 38 anchored footnotes · 4 vector/cleaned figures",
+      highlight: (s) => `${s.equations} mathematical equations · ${s.footnotes} anchored footnotes · ${s.figures} vector/cleaned figures`,
       afterLabel: "Re-Typeset + Vector Figures (rebook)",
       base: "demos/maxwell_electricity",
       prefix: "Maxwell_Electricity_1873",
-      stats: { sections: 12, words: 8889, figures: 4, equations: 54, footnotes: 38, warnings: 0, images: 4, elapsed: "235.4 s" },
       defaultPageIdx: 1,
       spreads: [
-        { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.png", after: "preview/match-title.png" },
-        { label: "∇ Convergence & Curl", origPage: 21, afterPage: 21, orig: "preview_orig/match-curl.png", after: "preview/match-curl.png" }
+        { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.webp", after: "preview/match-title.webp" },
+        { label: "∇ Convergence & Curl", origPage: 21, afterPage: 21, orig: "preview_orig/match-curl.webp", after: "preview/match-curl.webp" }
       ]
     },
     {
@@ -60,15 +57,14 @@
       title: "On the Origin of Species",
       author: "Charles Darwin",
       year: "1859",
-      highlight: "23 sections · 7,162 words · Fold-out diagram & structured table",
+      highlight: (s) => `${s.sections} sections · ${s.words.toLocaleString("en")} words · Fold-out diagram & structured table`,
       afterLabel: "Re-Typeset Output (rebook)",
       base: "demos/darwin_origin",
       prefix: "Darwin_Origin_1859",
-      stats: { sections: 23, words: 7162, figures: 1, equations: 0, footnotes: 0, warnings: 0, images: 1, elapsed: "104.8 s" },
       defaultPageIdx: 1,
       spreads: [
-        { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.png", after: "preview/match-title.png" },
-        { label: "Introduction: Abstract", origPage: 9, afterPage: 3, orig: "preview_orig/match-intro.png", after: "preview/match-intro.png" }
+        { label: "Title Page", origPage: 1, afterPage: 1, orig: "preview_orig/match-title.webp", after: "preview/match-title.webp" },
+        { label: "Introduction: Abstract", origPage: 9, afterPage: 3, orig: "preview_orig/match-intro.webp", after: "preview/match-intro.webp" }
       ]
     }
   ];
@@ -115,7 +111,7 @@
       <div class="panel-header">
         <div>
           <h2>${book.title} (${book.year})</h2>
-          <p class="panel-author">by <strong>${book.author}</strong> · ${book.highlight}</p>
+          <p class="panel-author">by <strong>${book.author}</strong> · ${book.highlight(s)}</p>
         </div>
         <span class="status-pill">EAA EPUB 3.3 Valid · ${s.warnings} Warnings</span>
       </div>
@@ -171,12 +167,12 @@
 
       <div class="metrics-strip">
         <span><strong>${s.sections}</strong> sections</span>
-        <span><strong>${s.words.toLocaleString()}</strong> words</span>
+        <span><strong>${s.words.toLocaleString("en")}</strong> words</span>
         <span><strong>${s.figures}</strong> figures</span>
         <span><strong>${s.equations}</strong> equations</span>
         <span><strong>${s.footnotes}</strong> footnotes</span>
         <span><strong>${s.images}</strong> EPUB images</span>
-        <span>Pipeline time: <strong>${s.elapsed}</strong></span>
+        <span>Pipeline time: <strong>${s.elapsedSec.toFixed(1)} s</strong></span>
       </div>
     `;
 
@@ -250,5 +246,45 @@
     if (e.key === "ArrowRight") stepPage(1, true);
   });
 
-  renderBook(activeBook);
+  // Stats come from each demo's run_summary.json (written by rebook) so the page
+  // can never drift from the deliverables it links to.
+  async function loadStats(book) {
+    const res = await fetch(`${book.base}/run_summary.json`);
+    if (!res.ok) throw new Error(`${book.id}: run_summary.json HTTP ${res.status}`);
+    const run = await res.json();
+    const a = run.artifacts;
+    const epub = a.epub3_eaa.validation;
+    book.stats = {
+      ...run.stats,
+      warnings: a.pdf_pod.warnings + a.pdf_remarkable2.warnings,
+      pdfCount: 2,
+      images: epub.images,
+      epubValid: epub.valid,
+      epubMissingAlt: epub.missing_alt,
+      elapsedSec: run.elapsed_sec
+    };
+  }
+
+  function renderTotals() {
+    const sum = (key) => BOOKS.reduce((n, b) => n + b.stats[key], 0);
+    const set = (id, text) => (document.getElementById(id).textContent = text);
+    const warnings = sum("warnings");
+    const valid = BOOKS.filter((b) => b.stats.epubValid).length;
+    set("total-books", `${BOOKS.length} Public-Domain Excerpts`);
+    set("total-warnings", `${warnings} across all ${sum("pdfCount")} PDFs`);
+    set("badge-warnings", `${warnings} LuaLaTeX Warnings`);
+    set("total-epub", `${valid} / ${BOOKS.length} Valid (missing_alt: ${sum("epubMissingAlt")})`);
+    set("total-figures", `${sum("figures")} re-cropped & enhanced`);
+    set("total-eqfn", `${sum("equations")} equations · ${sum("footnotes")} footnotes`);
+  }
+
+  Promise.all(BOOKS.map(loadStats))
+    .then(() => {
+      renderTotals();
+      renderBook(activeBook);
+    })
+    .catch((err) => {
+      console.error(err);
+      detailEl.textContent = "Could not load demo data. Serve this folder over HTTP (see README).";
+    });
 })();
