@@ -1,1 +1,148 @@
-﻿<!DOCTYPE html><html lang="en"><head>  <meta charset="utf-8" />  <meta name="viewport" content="width=device-width, initial-scale=1" />  <title>rebook — Side-by-Side Book Re-Edition &amp; EAA EPUB 3.3 Demo</title>  <meta name="description" content="Side-by-side comparison of public-domain archival scans vs. rebook Print-on-Demand A5 PDFs, reMarkable 2 E-Ink editions, and validated EAA EPUB 3.3." />  <link rel="stylesheet" href="styles.css" /></head><body>  <header class="site-header">    <div class="container header-inner">      <a class="brand" href="#comparison">        <span class="brand-mark" aria-hidden="true">§</span>        <span class="brand-text">rebook</span>        <span class="brand-sub">Public-Domain File Comparison</span>      </a>      <nav class="site-nav" aria-label="Primary">        <a href="#comparison">File Comparison</a>        <a href="#pipeline">Pipeline</a>        <a href="#about">Accessibility</a>      </nav>    </div>  </header>  <main>    <section id="comparison" class="compare-section">      <div class="container">        <div class="compare-top">          <div>            <p class="eyebrow">Public-Domain Showcase · 1847–1920</p>            <h1>Original Scan vs. Re-Typeset Edition</h1>          </div>          <div class="badge-row" role="list" aria-label="Pipeline guarantees">            <span class="badge" role="listitem">0 LuaLaTeX Warnings</span>            <span class="badge" role="listitem">EAA EPUB 3.3 Validated</span>            <span class="badge" role="listitem">100% Local GPU</span>          </div>        </div>        <div class="book-tabs" role="tablist" aria-label="Demo books">          <button class="book-tab active" role="tab" aria-selected="true" data-book="byrne_euclid">            <span class="tab-year">1847</span>            <span class="tab-title">Byrne’s Euclid</span>          </button>          <button class="book-tab" role="tab" aria-selected="false" data-book="darwin_origin">            <span class="tab-year">1859</span>            <span class="tab-title">Darwin’s Origin</span>          </button>          <button class="book-tab" role="tab" aria-selected="false" data-book="maxwell_electricity">            <span class="tab-year">1873</span>            <span class="tab-title">Maxwell’s Treatise</span>          </button>          <button class="book-tab" role="tab" aria-selected="false" data-book="einstein_relativity">            <span class="tab-year">1920</span>            <span class="tab-title">Einstein’s Relativity</span>          </button>        </div>        <article id="book-detail" class="book-panel" aria-live="polite"></article>      </div>    </section>    <section id="pipeline" class="section section-alt">      <div class="container">        <div class="section-head">          <p class="eyebrow">Architecture</p>          <h2>Five Sequential, VRAM-Safe Stages</h2>          <p class="section-sub">Designed to run end-to-end on local 8 GB GPUs or isolated vLLM containers with zero third-party cloud leakage.</p>        </div>        <ol class="pipeline-grid">          <li class="stage-card">            <span class="stage-num">Stage 0</span>            <h3>2-Up Spread Preprocess</h3>            <p>Detects landscape spreads, locates the clean center gutter, trims dark scanner borders, deskews, and stretches paper white without crushing italics.</p>          </li>          <li class="stage-card">            <span class="stage-num">Stage 1</span>            <h3>MinerU 4.x OCR</h3>            <p>Runs layout analysis and formula/table recognition in an isolated GPU subprocess, freeing VRAM immediately on completion.</p>          </li>          <li class="stage-card">            <span class="stage-num">Stage 2</span>            <h3>Structure &amp; Typography</h3>            <p>Repairs reading-order inversions, merges multi-panel figures, re-crops plates at 300 DPI, anchors footnotes, and de-hyphenates prose.</p>          </li>          <li class="stage-card">            <span class="stage-num">Stage 3</span>            <h3>Local VLM Adjudication</h3>            <p>Verifies flagged OCR tokens directly from 300-DPI scan strips, recovers italics, and generates semantic <code>alt</code>-text for plates.</p>          </li>          <li class="stage-card">            <span class="stage-num">Stage 4</span>            <h3>Multi-Format Export</h3>            <p>Compiles LuaLaTeX POD A5 &amp; reMarkable 2 PDFs, builds validated EAA EPUB 3.3 archives, and generates an HTML QA review report.</p>          </li>        </ol>      </div>    </section>    <section id="about" class="section">      <div class="container about-grid">        <div>          <p class="eyebrow">Compliance &amp; Craft</p>          <h2>Built for Print, E-Ink &amp; EAA June 2025 Accessibility</h2>          <p>            Legacy digitization tools either dump unstyled OCR text or trap scans inside inaccessible image PDFs.            <strong>rebook</strong> bridges fine bookmaking and regulatory compliance:          </p>          <ul class="feature-list">            <li><strong>Single-page E-Ink fidelity:</strong> Figures on <em>reMarkable 2</em> are anchored inline immediately after their referring paragraph—never floated to an invisible facing page.</li>            <li><strong>Print-on-Demand precision:</strong> ISO A5 typography with <em>Libertinus Serif</em>, <em>Libertinus Math</em>, <em>Fira Sans</em>, micro-typography, and halftone plate normalization.</li>            <li><strong>EAA EPUB 3.3:</strong> Semantic XHTML5 landmarks, bidirectional <code>noteref</code>/<code>footnote</code> links, <code>page-list</code> navigation, and complete <code>schema:accessibility*</code> metadata.</li>          </ul>        </div>        <aside class="audit-box">          <h3>Verified Demo Metrics</h3>          <dl class="audit-dl">            <div><dt>Total Classics Processed</dt><dd>4 Public-Domain Excerpts</dd></div>            <div><dt>LuaLaTeX Build Warnings</dt><dd>0 across all 8 PDFs</dd></div>            <div><dt>EPUB 3.3 Validation</dt><dd>4 / 4 Valid (missing_alt: 0)</dd></div>            <div><dt>Total Plates &amp; Diagrams</dt><dd>80 re-cropped &amp; enhanced</dd></div>            <div><dt>Equations &amp; Footnotes</dt><dd>68 equations · 38 footnotes</dd></div>          </dl>        </aside>      </div>    </section>  </main>  <footer class="site-footer">    <div class="container footer-inner">      <p>        <strong>Public Domain Notice:</strong> All four sample works (1847–1920), including the original scan excerpts, are in the public domain.      </p>      <p class="footer-meta">Palimpseste Editions · rebook-demo · GitHub Pages Showcase</p>    </div>  </footer>  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Side-by-side page preview">    <button class="lb-close" id="lb-close" aria-label="Close preview">&times;</button>    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous page">&#8249;</button>    <div class="lb-pair">      <figure class="lb-figure">        <span class="lb-tag">Original Scan</span>        <img id="lb-img-orig" src="" alt="" />      </figure>      <figure class="lb-figure">        <span class="lb-tag">Re-Typeset (rebook)</span>        <img id="lb-img-new" src="" alt="" />      </figure>    </div>    <p class="lb-caption" id="lb-caption"></p>    <button class="lb-nav lb-next" id="lb-next" aria-label="Next page">&#8250;</button>  </div>  <script src="app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>rebook — Side-by-Side Book Re-Edition &amp; EAA EPUB 3.3 Demo</title>
+  <meta name="description" content="Side-by-side comparison of public-domain archival scans vs. rebook Print-on-Demand A5 PDFs, reMarkable 2 E-Ink editions, and validated EAA EPUB 3.3." />
+  <link rel="stylesheet" href="styles.css" /></head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#comparison">
+        <span class="brand-mark" aria-hidden="true">§</span>
+        <span class="brand-text">rebook</span>
+        <span class="brand-sub">Public-Domain File Comparison</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#comparison">File Comparison</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#about">Accessibility</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="comparison" class="compare-section">
+      <div class="container">
+        <div class="compare-top">
+          <div>
+            <p class="eyebrow">Public-Domain Showcase · 1847–1920</p>
+            <h1>Original Scan vs. Re-Typeset Edition</h1>
+          </div>
+          <div class="badge-row" role="list" aria-label="Pipeline guarantees">
+            <span class="badge" role="listitem" id="badge-warnings">0 LuaLaTeX Warnings</span>
+            <span class="badge" role="listitem">EAA EPUB 3.3 Validated</span>
+            <span class="badge" role="listitem">100% Local GPU</span>
+          </div>
+        </div>
+        <div class="book-tabs" role="tablist" aria-label="Demo books">
+          <button class="book-tab active" role="tab" aria-selected="true" data-book="byrne_euclid">
+            <span class="tab-year">1847</span>
+            <span class="tab-title">Byrne’s Euclid</span>
+          </button>
+          <button class="book-tab" role="tab" aria-selected="false" data-book="darwin_origin">
+            <span class="tab-year">1859</span>
+            <span class="tab-title">Darwin’s Origin</span>
+          </button>
+          <button class="book-tab" role="tab" aria-selected="false" data-book="maxwell_electricity">
+            <span class="tab-year">1873</span>
+            <span class="tab-title">Maxwell’s Treatise</span>
+          </button>
+          <button class="book-tab" role="tab" aria-selected="false" data-book="einstein_relativity">
+            <span class="tab-year">1920</span>
+            <span class="tab-title">Einstein’s Relativity</span>
+          </button>
+        </div>
+        <article id="book-detail" class="book-panel" aria-live="polite"></article>
+      </div>
+    </section>
+    <section id="pipeline" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Architecture</p>
+          <h2>Five Sequential, VRAM-Safe Stages</h2>
+          <p class="section-sub">Designed to run end-to-end on local 8 GB GPUs or isolated vLLM containers with zero third-party cloud leakage.</p>
+        </div>
+        <ol class="pipeline-grid">
+          <li class="stage-card">
+            <span class="stage-num">Stage 0</span>
+            <h3>2-Up Spread Preprocess</h3>
+            <p>Detects landscape spreads, locates the clean center gutter, trims dark scanner borders, deskews, and stretches paper white without crushing italics.</p>
+          </li>
+          <li class="stage-card">
+            <span class="stage-num">Stage 1</span>
+            <h3>MinerU 4.x OCR</h3>
+            <p>Runs layout analysis and formula/table recognition in an isolated GPU subprocess, freeing VRAM immediately on completion.</p>
+          </li>
+          <li class="stage-card">
+            <span class="stage-num">Stage 2</span>
+            <h3>Structure &amp; Typography</h3>
+            <p>Repairs reading-order inversions, merges multi-panel figures, re-crops plates at 300 DPI, anchors footnotes, and de-hyphenates prose.</p>
+          </li>
+          <li class="stage-card">
+            <span class="stage-num">Stage 3</span>
+            <h3>Local VLM Adjudication</h3>
+            <p>Verifies flagged OCR tokens directly from 300-DPI scan strips, recovers italics, and generates semantic <code>alt</code>-text for plates.</p>
+          </li>
+          <li class="stage-card">
+            <span class="stage-num">Stage 4</span>
+            <h3>Multi-Format Export</h3>
+            <p>Compiles LuaLaTeX POD A5 &amp; reMarkable 2 PDFs, builds validated EAA EPUB 3.3 archives, and generates an HTML QA review report.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Compliance &amp; Craft</p>
+          <h2>Built for Print, E-Ink &amp; EAA June 2025 Accessibility</h2>
+          <p>
+            Legacy digitization tools either dump unstyled OCR text or trap scans inside inaccessible image PDFs.
+            <strong>rebook</strong> bridges fine bookmaking and regulatory compliance:
+          </p>
+          <ul class="feature-list">
+            <li><strong>Single-page E-Ink fidelity:</strong> Figures on <em>reMarkable 2</em> are anchored inline immediately after their referring paragraph—never floated to an invisible facing page.</li>
+            <li><strong>Print-on-Demand precision:</strong> ISO A5 typography with <em>Libertinus Serif</em>, <em>Libertinus Math</em>, <em>Fira Sans</em>, micro-typography, and halftone plate normalization.</li>
+            <li><strong>EAA EPUB 3.3:</strong> Semantic XHTML5 landmarks, bidirectional <code>noteref</code>/<code>footnote</code> links, <code>page-list</code> navigation, and complete <code>schema:accessibility*</code> metadata.</li>
+          </ul>
+        </div>
+        <aside class="audit-box">
+          <h3>Verified Demo Metrics</h3>
+          <dl class="audit-dl">
+            <div><dt>Total Classics Processed</dt><dd id="total-books">4 Public-Domain Excerpts</dd></div>
+            <div><dt>LuaLaTeX Build Warnings</dt><dd id="total-warnings">0 across all 8 PDFs</dd></div>
+            <div><dt>EPUB 3.3 Validation</dt><dd id="total-epub">4 / 4 Valid (missing_alt: 0)</dd></div>
+            <div><dt>Total Plates &amp; Diagrams</dt><dd id="total-figures">80 re-cropped &amp; enhanced</dd></div>
+            <div><dt>Equations &amp; Footnotes</dt><dd id="total-eqfn">68 equations · 38 footnotes</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Public Domain Notice:</strong> All four sample works (1847–1920), including the original scan excerpts, are in the public domain.
+      </p>
+      <p class="footer-meta">Palimpseste Editions · rebook-demo · GitHub Pages Showcase</p>
+    </div>
+  </footer>
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Side-by-side page preview">
+    <button class="lb-close" id="lb-close" aria-label="Close preview">&times;</button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous page">&#8249;</button>
+    <div class="lb-pair">
+      <figure class="lb-figure">
+        <span class="lb-tag">Original Scan</span>
+        <img id="lb-img-orig" src="" alt="" />
+      </figure>
+      <figure class="lb-figure">
+        <span class="lb-tag">Re-Typeset (rebook)</span>
+        <img id="lb-img-new" src="" alt="" />
+      </figure>
+    </div>
+    <p class="lb-caption" id="lb-caption"></p>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next page">&#8250;</button>
+  </div>
+  <script src="app.js"></script></body>
+</html>
